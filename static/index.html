@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MUSEUM — Tabriklar muzeyi</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="ambient a"></div><div class="ambient b"></div>
+<header><div class="brand">MUSE<span>UM</span></div><div class="tag">SIZNING XOTIRALARINGIZ — BIR MUZEYDA</div></header>
+<main id="creator" class="wrap">
+  <section class="hero">
+    <div class="eyebrow">✦ MAXSUS LAHZALAR UCHUN ✦</div>
+    <h1>O‘z tabrik <em>muzeyingizni</em> yarating</h1>
+    <p>Yaqin insoningiz uchun esda qolarli virtual makon yarating. Suratlar, videolar va samimiy tilaklar — barchasi bir joyda.</p>
+  </section>
+  <section class="panel">
+    <div class="step-title"><span>01</span><div><h2>Muzeyni sozlash</h2><p>Kim uchun va qanday kayfiyatda?</p></div></div>
+    <form id="museumForm">
+      <label>Muzey nomi<input name="title" required maxlength="100" placeholder="Masalan: Eng yaxshi xotiralarimiz"></label>
+      <label>Kim uchun?
+        <select name="recipient">
+          <option>Qiz do‘stimga</option><option>O‘g‘il bola do‘stimga</option>
+          <option>Sevgilimga</option><option>Onamga</option><option>Otamga</option>
+          <option>Do‘stimga</option><option>Oila a’zomga</option><option>Boshqa</option>
+        </select>
+      </label>
+      <label>Muzey uslubi
+        <div class="themes">
+          <label class="theme"><input type="radio" name="theme" value="winter" checked><span>❄️<b>Qish</b></span></label>
+          <label class="theme"><input type="radio" name="theme" value="newyear"><span>🎄<b>Yangi yil</b></span></label>
+          <label class="theme"><input type="radio" name="theme" value="history"><span>🏛️<b>Tarixiy</b></span></label>
+          <label class="theme"><input type="radio" name="theme" value="simple"><span>✨<b>Oddiy</b></span></label>
+          <label class="theme"><input type="radio" name="theme" value="friendly"><span>💛<b>Do‘stona</b></span></label>
+        </div>
+      </label>
+      <label>Qahramon tanlang
+        <div class="characters">
+          <label class="character"><input type="radio" name="character" value="bear" checked><span>🐻</span><b>Ayiqcha</b></label>
+          <label class="character"><input type="radio" name="character" value="person"><span>🧑</span><b>Odamcha</b></label>
+          <label class="character"><input type="radio" name="character" value="girl"><span>👩</span><b>Qizcha</b></label>
+        </div>
+      </label>
+      <label>Tabrik matni<textarea name="message" rows="5" required maxlength="2000" placeholder="Bu yerga o‘z tilaklaringizni yozing..."></textarea></label>
+      <label>Rasm yoki video qo‘shish <small>(8 tagacha, har biri 25 MB gacha)</small><input type="file" name="media" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm" multiple></label>
+      <button class="primary" type="submit">Muzeyni yaratish <span>→</span></button>
+      <p id="status" class="status" role="status"></p>
+    </form>
+  </section>
+</main>
+<main id="viewer" class="wrap hidden">
+  <button id="back" class="back">← Yangi muzey yaratish</button>
+  <section class="museum-view">
+    <div class="museum-top"><div class="museum-mark">M</div><p>YOU ARE INVITED TO</p><h1 id="viewTitle"></h1><div id="viewCharacter" class="big-character"></div><div id="viewRecipient" class="recipient"></div></div>
+    <div id="viewMessage" class="view-message"></div>
+    <div id="viewMedia" class="media-grid"></div>
+    <div class="museum-foot">MUSEUM · A PLACE FOR MEMORIES</div>
+  </section>
+  <button id="share" class="primary">Havolani nusxalash ↗</button><p id="shareStatus" class="status"></p>
+</main>
+<footer>© MUSEUM · Har bir xotira alohida bir olam</footer>
+<script src="/static/app.js"></script>
+</body></html>
